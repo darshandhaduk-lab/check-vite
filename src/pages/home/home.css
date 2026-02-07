@@ -105,10 +105,22 @@ a {
 
 .el-957069d83e78 {
   position: absolute;
-  left: 427px;
-  top: 132px;
+  left: 292px;
+  top: 96px;
   margin: 0px 0px 0px 0px;
   font-size: 32px;
   font-weight: bold;
-  color: #1a1a2e;
+  color: #ffffff;
+}
+
+.el-934ca44de20f {
+  position: absolute;
+  left: 269px;
+  top: 208px;
+  width: 200px;
+  height: 100px;
+  background-color: #db7575;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin: 0px 0px 0px 0px;
 }
